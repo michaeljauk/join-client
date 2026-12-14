@@ -18,6 +18,7 @@ module.exports = {
       from: {},
       to: {
         couldNotResolve: true,
+        pathNot: ["^join-sdk$", "^[.]/spec[.]json$"],
       },
     },
     {
