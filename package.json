@@ -23,13 +23,17 @@
     "format:check": "prettier --check .",
     "typecheck": "turbo run typecheck",
     "generate": "turbo run generate",
-    "spec:fetch": "node scripts/fetch-spec.mjs"
+    "spec:fetch": "node scripts/fetch-spec.mjs",
+    "knip": "knip",
+    "depcruise": "depcruise packages scripts --config .dependency-cruiser.cjs"
   },
   "devDependencies": {
     "@commitlint/cli": "^21.2.4",
     "@commitlint/config-conventional": "^21.2.4",
     "@typescript/native": "npm:typescript@7.0.2",
+    "dependency-cruiser": "^18.9.1",
     "husky": "^9.1.7",
+    "knip": "^6.55.0",
     "oxlint": "1.89.0",
     "oxlint-tsgolint": "7.0.2005",
     "prettier": "^3.8.2",

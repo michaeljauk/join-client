@@ -99,3 +99,13 @@ JOIN with another system. Those belong in the consumer.
 - Do not log tokens or candidate data. Redact both in issues and test fixtures.
 - Do not commit real candidate data, attachment URLs or `sig` values.
 - Do not add write operations to examples without a warning. Writes take effect at once.
+
+## Stack migration: next time you touch this repo
+
+Do these steps with your next change here. Each step is small and can go into its own PR.
+
+1. Format with oxfmt instead of Prettier.
+2. Replace tsup with tsdown in the three packages.
+3. Move pnpm from 10.32.1 to 12 (`packageManager` in package.json, `version` in the CI and release workflows).
+4. Move knip and dependency-cruiser from `warn-checks` to `checks` in `.github/workflows/ci.yml`
+   after two weeks in warn mode with fewer than 10 percent false positives.
