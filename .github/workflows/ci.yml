@@ -28,7 +28,14 @@ jobs:
           cache: pnpm
       - run: pnpm install --frozen-lockfile
       - run: pnpm generate
-      - run: pnpm turbo run typecheck build test --affected
+      - name: Typecheck, build and test (affected packages on pull requests)
+        if: github.event_name == 'pull_request'
+        env:
+          TURBO_SCM_BASE: origin/${{ github.base_ref }}
+        run: pnpm turbo run typecheck build test --affected
+      - name: Typecheck, build and test (all packages on push)
+        if: github.event_name != 'pull_request'
+        run: pnpm turbo run typecheck build test
       - run: pnpm lint
       - run: pnpm format:check
 
