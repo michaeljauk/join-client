@@ -1,0 +1,11 @@
+{
+  "$schema": "https://unpkg.com/knip@6/schema.json",
+  "ignoreDependencies": ["@typescript/native"],
+  "workspaces": {
+    ".": {},
+    "packages/*": {
+      "entry": ["scripts/*.{js,mjs}"],
+      "ignore": ["src/generated.ts"]
+    }
+  }
+}
