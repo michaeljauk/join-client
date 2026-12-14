@@ -40,6 +40,6 @@ jobs:
       - run: pnpm format:check
 
   baseline:
-    uses: ./.github/workflows/node-ci.yml
+    uses: michaeljauk/ci-baseline/.github/workflows/node-ci.yml@62559b627f54800d5e5addc9323b5033eefa253b # main
     with:
       checks: ""
