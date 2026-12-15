@@ -106,6 +106,6 @@ Do these steps with your next change here. Each step is small and can go into it
 
 1. Format with oxfmt instead of Prettier.
 2. Replace tsup with tsdown in the three packages.
-3. Move pnpm from 10.32.1 to 12 (`packageManager` in package.json, `version` in the CI and release workflows).
+3. Move pnpm from 10.32.1 to 12 (`packageManager` in package.json; the CI and release workflows read it from there).
 4. Move knip and dependency-cruiser from `warn-checks` to `checks` in `.github/workflows/ci.yml`
    after two weeks in warn mode with fewer than 10 percent false positives.
